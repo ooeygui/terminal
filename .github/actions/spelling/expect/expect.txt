@@ -442,6 +442,7 @@ DELAYLOAD
 DELETEONRELEASE
 depersist
 deprioritized
+DESKTOPWALLPAPER
 DESTROYCLIPBOARD
 devicecode
 devshell
@@ -899,7 +900,6 @@ LOGBRUSH
 LOGFONT
 LOGFONTA
 LOGFONTW
-logissue
 losslessly
 loword
 lparam
@@ -1185,7 +1185,6 @@ osc
 OSDEPENDSROOT
 OSG
 OSGENG
-otm
 OUTOFCONTEXT
 Outptr
 outstr
@@ -1443,7 +1442,6 @@ rodata
 rosetta
 RRF
 RRRGGGBB
-rsas
 rtcore
 RTEXT
 RTLREADING
@@ -1985,7 +1983,6 @@ XTPOPSGR
 XTPUSHSGR
 xtr
 XTWINOPS
-xunit
 xutr
 xvalue
 XVIRTUALSCREEN

@@ -15,6 +15,7 @@ BYCOMMAND
 charconv
 CLOSEAPP
 cmdletbinding
+COLORMATRIX
 colspan
 COMDLG
 commandlinetoargv
@@ -24,14 +25,18 @@ CThread
 CXICON
 CYICON
 dataobject
+dcomp
 debugbreak
 delayimp
 dlldata
 dnom
 DONTADDTORECENT
+DWMCOMPOSITIONCHANGED
 DWMSBT
 DWMWA
 DWORDLONG
+DWPOS
+dxguid
 EMPH
 endfor
 ENDSESSION
@@ -48,6 +53,7 @@ FORCEMINIMIZE
 frac
 fullkbd
 futex
+GAUSSIANBLUR
 GETDESKWALLPAPER
 GETHIGHCONTRAST
 GETMOUSEHOVERTIME
@@ -62,6 +68,7 @@ href
 hrgn
 HTCLOSE
 hwinsta
+HWNDNEXT
 IAppearance
 ICONINFO
 IDirect
@@ -124,6 +131,7 @@ overridable
 PAGESCROLL
 PALLOC
 PATINVERT
+PBGRA
 PICKFOLDERS
 PINPUT
 pmr

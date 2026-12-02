@@ -71,6 +71,7 @@ rlig
 rubyw
 runtimes
 servicebus
+slideshow
 slnt
 ssh
 stakeholders
